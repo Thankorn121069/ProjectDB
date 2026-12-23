@@ -1,0 +1,13 @@
+{
+  "name": "computer-inventory",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start": "concurrently -k \"npm run start --prefix server\" \"npm run preview --prefix client -- --host 0.0.0.0\"",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
